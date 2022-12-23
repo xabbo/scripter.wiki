@@ -25,11 +25,21 @@ You can change your motto with `SetUserMotto(motto)` and clothing with `SetUserF
 
 # Room
 
-...
+The scripter tracks whether the user is in a room, the current room's information, its floor plan, heightmap, furni, users, pets and bots.\
+`IsInRoom` will return whether the user is in a room or not.
+You can access the state of the current room with `Room`.
+
+```cs
+if (IsInRoom) {
+  Log($"You are currently in room: {Room.Name}, owned by {Room.OwnerName}");
+} else {
+  Log($"You are not currently in a room.");
+}
+```
 
 # Furni
 
-...
+You can access all furni in the room with `Furni`, floor items with `FloorItems` and wall items with `WallItems`.
 
 # Inventory
 
