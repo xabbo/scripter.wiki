@@ -37,10 +37,16 @@ if (IsInRoom) {
 }
 ```
 
+# Entities
+
 # Furni
 
 You can access all furni in the room with `Furni`, floor items with `FloorItems` and wall items with `WallItems`.
 
 # Inventory
+
+...
+
+# Trade
 
 ...
