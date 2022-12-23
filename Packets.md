@@ -3,7 +3,7 @@ Incoming and outgoing message headers can be accessed through the global `In` an
 `In.Status`, `Out.Move`
 
 Message names are based on the Unity client, however, you can still access a header by its Flash name.\
-This is equivalent to the above:\
+This is equivalent to the above, but accessed using their Flash names:\
 `In["UserUpdate"]`, `Out["MoveAvatar"]`
 
 # Sending
