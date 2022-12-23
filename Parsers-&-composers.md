@@ -1,8 +1,9 @@
-[Xabbo.Core](https://github.com/b7c/Xabbo.Core) provides many parsers and composers that make it easy to parse and compose packets.
+[Xabbo.Core](https://github.com/b7c/Xabbo.Core) provides many parsers and composers that make it easy to parse and compose packets.\
+Any `IComposable` object such as `FloorItem` can be passed into the `Send` method and its structure will be written to the packet.
 
 # Client-side injection
 
-The following will inject a client-side Pink Dragon Lamp at the user's current location:
+Inject a client-side Pink Dragon Lamp at the user's current location:
 ```cs
 Send(In.ActiveObjectAdd, new FloorItem {
   Id = 123456,
@@ -18,3 +19,4 @@ Send(In.ActiveObjectAdd, new FloorItem {
   }
 });
 ```
+
