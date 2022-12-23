@@ -9,6 +9,7 @@ Send(In.ActiveObjectAdd, new FloorItem {
   Kind = FurniData["rare_dragonlamp_pink"].Kind,
   Location = Self.Location,
   Direction = Self.Direction,
+  OwnerId = 1,
   OwnerName = "xabbo scripter",
   Data = new LegacyData() {
     Flags = ItemDataFlags.IsLimitedRare,
