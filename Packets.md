@@ -24,3 +24,25 @@ Send(In.Chat, 0, "hello, client", 0, 30, 0, 0); // {in:Chat}{i:0}{s:"hello, clie
 ```
 
 **Note:** _Sending packets with an invalid message header to the server will get you **banned**, but the Scripter won't allow you to do this unless you use an explicit header value with `Header.Out(value)` - you should never need to use this. The server generally ignores packets with invalid structure, however, you should still take care not to send them. If you send a packet with an invalid structure to the client it will cause it to crash, and you will need to reload._
+
+# Receiving
+
+Use the `Receive` method to receive packets.\
+The first argument specifies which headers to receive, then optionally a timeout value in milliseconds, and whether or not to block the packet.
+
+The following will receive a Chat packet, then display the message in the log:
+```cs
+var packet = Receive(In.Chat);
+string message = packet.ReadString(4);
+Log(message);
+```
+
+You can also 'receive' outgoing packets, which allows you to wait for an outgoing to be sent by the client and capture it.\
+Specifying `block: true` lets you prevent the packet from being sent to the server after it is captured.\
+The following will capture an outgoing movement packet, block it, and display the coordinates in the log:
+```cs
+using Xabbo; // temporarily needed for beta.120, includes the Packet.Read<> extension method
+var packet = Receive(Out.Move, block: true);
+var x, y = packet.Read<int, int>();
+Log($"Blocked movement to x: {x}, y: {y}");
+```
