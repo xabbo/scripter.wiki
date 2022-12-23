@@ -7,10 +7,12 @@
   * [Delays][general-delays]
   * [Errors][general-errors]
 * ### [Packets][packets]
-  * [Message Headers][packets-headers]
-  * [Message Headers][packets-headers]
-  * [Message Headers][packets-headers]
-  * [Message Headers][packets-headers]
+  * [Headers][packets-headers]
+  * [Sending][packets-sending]
+  * [Receiving][packets-receiving]
+  * [Intercepting][packets-headers]
+  * [Blocking][packets-blocking]
+  * [Modifying][packets-modifying]
 * ### [Game State][state]
   * [User][state-user]
   * [Room][state-room]
@@ -31,11 +33,11 @@
 
 [packets]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets
 [packets-headers]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#message-headers
-[packets-sending]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#sending-packets
-[packets-receiving]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#receiving-packets
-[packets-intercepting]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#intercepting-packets
-[packets-blocking]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#blocking-intercepted-packets
-[packets-modifying]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#modifying-intercepted-packets
+[packets-sending]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#sending
+[packets-receiving]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#receiving
+[packets-intercepting]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#intercepting
+[packets-blocking]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#blocking
+[packets-modifying]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#modifying
 
 [state]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state
 [state-user]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#user
