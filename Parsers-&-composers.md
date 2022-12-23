@@ -1,11 +1,11 @@
-`Xabbo.Core` provides many parsers and composers that make it easy to parse and compose packets.
+[Xabbo.Core](https://github.com/b7c/Xabbo.Core) provides many parsers and composers that make it easy to parse and compose packets.
 
 # Client-side injection
 
 The following will inject a client-side Pink Dragon Lamp at the user's current location:
 ```cs
 Send(In.ActiveObjectAdd, new FloorItem {
-  Id = 123123126,
+  Id = 123456,
   Kind = FurniData["rare_dragonlamp_pink"].Kind,
   Location = Self.Location,
   Direction = Self.Direction,
