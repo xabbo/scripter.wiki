@@ -1,3 +1,21 @@
+# Scripts
+
+Scripts are `*.csx` files stored in the `%APPDATA%\xabbo\scripter\scripts` folder by default.
+
+To name scripts and sort them into groups within the script list, use the following syntax at the top of the file:
+
+```cs
+/// @name Script name
+/// @group Group name
+```
+
+I would also suggest using the following metadata at the top of the file:
+* `/// @desc` - a short description about the script
+* `/// @author` - the author of the script
+* `/// @version` - the version of the script
+* `/// @scripter` - the version of the scripter that the script was written for, e.g. `1.0.0-beta.120`
+* `/// @roomid` - the ID of the room the script was written for, possibly a comma separated list of room IDs
+
 # Logging
 
 Use `Log(message)` to output a line to the script's log.
