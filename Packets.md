@@ -1,4 +1,4 @@
-# Message headers
+# Headers
 Incoming and outgoing message headers can be accessed through the global `In` and `Out` variables:\
 `In.Status`, `Out.Move`
 
@@ -6,7 +6,7 @@ Message names are based on the Unity client, however, you can still access a hea
 This is equivalent to the above:\
 `In["UserUpdate"]`, `Out["MoveAvatar"]`
 
-# Sending packets
+# Sending
 
 Use the `Send` method to send packets to the server or client.\
 You can append a number of arguments after the header which will be written to the packet.\
@@ -25,7 +25,7 @@ Send(In.Chat, 0, "hello, client", 0, 30, 0, 0); // {in:Chat}{i:0}{s:"hello, clie
 
 **Note:** _Sending packets with an invalid message header to the server will get you **banned**, but the Scripter won't allow you to do this unless you use an explicit header value with `Header.Out(value)` - you should never need to use this. The server generally ignores packets with invalid structure, however, you should still take care to only send correctly structured packets. If you send a packet with an invalid structure to the client it will cause it to crash, and you will need to reload._
 
-# Receiving packets
+# Receiving
 
 Use the `Receive` method to receive packets.\
 The first argument specifies which headers to receive, then optionally a timeout value in milliseconds, and whether or not to block the packet.
@@ -48,7 +48,7 @@ var x, y = packet.Read<int, int>();
 Log($"Blocked movement to {x}, {y}");
 ```
 
-# Intercepting packets
+# Intercepting
 
 Intercepting allows you to block or modify packets between the client and server.\
 The following will register a callback that intercepts `Chat` packets and outputs the message to the log.
@@ -68,7 +68,7 @@ OnIntercept((In.Whisper, In.Chat, In.Shout), e => {
 Wait();
 ```
 
-# Blocking intercepted packets
+# Blocking
 
 To block a packet, call `Block()` on the `InterceptArgs` that gets passed into the callback.
 ```cs
@@ -82,7 +82,7 @@ OnIntercept(Out.Move, e => {
 Wait();
 ```
 
-# Modifying intercepted packets
+# Modifying
 
 You can write to intercepted packets which will modify them before they are sent to the client/server.\
 The following will replace all shout packets to upper-case:
