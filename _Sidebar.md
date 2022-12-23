@@ -32,7 +32,7 @@
 [general-errors]: https://github.com/b7c/Xabbo.Scripter/wiki/General
 
 [packets]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets
-[packets-headers]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#message-headers
+[packets-headers]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#headers
 [packets-sending]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#sending
 [packets-receiving]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#receiving
 [packets-intercepting]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#intercepting
