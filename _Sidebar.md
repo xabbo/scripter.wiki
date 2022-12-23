@@ -13,6 +13,7 @@
   * [Entities][state-entities]
   * [Furni][state-furni]
   * [Inventory][state-inventory]
+  * [Trade][state-trade]
 * ### [Parsers & Composers][parsers]
 
 [home]: https://github.com/b7c/Xabbo.Scripter/wiki
@@ -32,5 +33,6 @@
 [state-entities]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#entities
 [state-furni]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#furni
 [state-inventory]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#inventory
+[state-trade]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#trade
 
 [parsers]: https://github.com/b7c/Xabbo.Scripter/wiki/Parsers-&-composers
