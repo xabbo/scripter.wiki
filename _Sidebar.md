@@ -7,7 +7,12 @@
   * [Delays][general-delays]
   * [Errors][general-errors]
 * ### [Packets][packets]
-* ### [Game State][gamestate]
+* ### [Game State][state]
+  * [User][state-user]
+  * [Room][state-room]
+  * [Entities][state-entities]
+  * [Furni][state-furni]
+  * [Inventory][state-inventory]
 * ### [Parsers & Composers][parsers]
 
 [home]: https://github.com/b7c/Xabbo.Scripter/wiki
@@ -21,6 +26,11 @@
 
 [packets]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets
 
-[gamestate]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state
+[state]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state
+[state-user]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#user
+[state-room]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#room
+[state-entities]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#entities
+[state-furni]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#furni
+[state-inventory]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#inventory
 
 [parsers]: https://github.com/b7c/Xabbo.Scripter/wiki/Parsers-&-composers
