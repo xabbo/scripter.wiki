@@ -10,7 +10,7 @@
   * [Headers][packets-headers]
   * [Sending][packets-sending]
   * [Receiving][packets-receiving]
-  * [Intercepting][packets-headers]
+  * [Intercepting][packets-intercepting]
   * [Blocking][packets-blocking]
   * [Modifying][packets-modifying]
 * ### [Game State][state]
