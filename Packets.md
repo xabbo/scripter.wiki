@@ -41,7 +41,7 @@ You can also 'receive' outgoing packets, which allows you to wait for an outgoin
 Specifying `block: true` lets you prevent the packet from being sent to the server after it is captured.\
 The following will capture an outgoing movement packet, block it, and display the coordinates in the log:
 ```cs
-using Xabbo; // temporarily needed for beta.120, includes the Packet.Read<> extension method
+using Xabbo; // temporarily needed for <= beta.120, includes the Packet.Read<> extension method
 var packet = Receive(Out.Move, block: true);
 var x, y = packet.Read<int, int>();
 Log($"Blocked movement to x: {x}, y: {y}");
