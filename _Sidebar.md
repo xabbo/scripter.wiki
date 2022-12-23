@@ -7,6 +7,10 @@
   * [Delays][general-delays]
   * [Errors][general-errors]
 * ### [Packets][packets]
+  * [Message Headers][packets-headers]
+  * [Message Headers][packets-headers]
+  * [Message Headers][packets-headers]
+  * [Message Headers][packets-headers]
 * ### [Game State][state]
   * [User][state-user]
   * [Room][state-room]
@@ -26,6 +30,12 @@
 [general-errors]: https://github.com/b7c/Xabbo.Scripter/wiki/General
 
 [packets]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets
+[packets-headers]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#message-headers
+[packets-sending]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#sending-packets
+[packets-receiving]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#receiving-packets
+[packets-intercepting]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#intercepting-packets
+[packets-blocking]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#blocking-intercepted-packets
+[packets-modifying]: https://github.com/b7c/Xabbo.Scripter/wiki/Packets#modifying-intercepted-packets
 
 [state]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state
 [state-user]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#user
