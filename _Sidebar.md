@@ -1,9 +1,9 @@
 # Xabbo Scripter
-* [Getting Started][start]
-* [General][general]
-* [Packets][packets]
-* [Game State][gamestate]
-* [Parsers & Composers][parsers]
+* ### [Getting Started][start]
+* ### [General][general]
+* ### [Packets][packets]
+* ### [Game State][gamestate]
+* ### [Parsers & Composers][parsers]
 
 [start]: https://github.com/b7c/Xabbo.Scripter/wiki
 [general]: https://github.com/b7c/Xabbo.Scripter/wiki/General
