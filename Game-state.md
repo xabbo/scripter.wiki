@@ -39,6 +39,26 @@ if (IsInRoom) {
 
 # Entities
 
+All entities (users, pets & bots) in a room are tracked. `Entities` allows you to access all entities in the room.\
+To access specific types of entities you can use `Users`, `Pets` and `Bots`.
+
+```cs
+Log($"There are {Entities.Count()} entities in the room");
+Log($"Users: {Users.Count()}");
+Log($"Pets: {Pets.Count()}");
+Log($"Bots: {Bots.Count()}");
+```
+
+You can get an entity, user, pet or bot in the room by its ID, index or name with:\
+`GetEntity(index)`, `GetUser(index)`, `GetPet(index)` etc.\
+`GetUser("name")` and `GetUserById(id)`.
+
+Log the name and motto of all users in the room:
+```cs
+foreach (var user in Users)
+  Log($"{user.Name}: {user.Motto}");
+```
+
 # Furni
 
 You can access all furni in the room with `Furni`, floor items with `FloorItems` and wall items with `WallItems`.
