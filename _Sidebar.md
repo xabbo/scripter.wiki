@@ -21,6 +21,7 @@
   * [Inventory][state-inventory]
   * [Trade][state-trade]
 * ### [Parsers & Composers][parsers]
+* ### [Samples][samples]
 
 [home]: https://github.com/b7c/Xabbo.Scripter/wiki
 [start]: https://github.com/b7c/Xabbo.Scripter/wiki#getting-started
@@ -48,3 +49,5 @@
 [state-trade]: https://github.com/b7c/Xabbo.Scripter/wiki/Game-state#trade
 
 [parsers]: https://github.com/b7c/Xabbo.Scripter/wiki/Parsers-&-composers
+
+[samples]: https://github.com/b7c/Xabbo.Scripter/wiki/Samples
