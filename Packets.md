@@ -23,7 +23,7 @@ The following will display a client-side chat bubble:
 Send(In.Chat, 0, "hello, client", 0, 30, 0, 0); // {in:Chat}{i:0}{s:"hello, client"}{i:0}{i:30}{i:0}{i:0}
 ```
 
-**Note:** _The server generally ignores packets with invalid structure, however, you should still take care to only send correctly structured packets. If you send a packet with an invalid structure to the client it will cause it to crash, and you will need to reload. Sending packets with an undefined message header to the server can get you banned, but the scripter won't allow you to do this (unless you specify an explicit header value - you shouldn't need to do this)._
+**Note:** _The server generally ignores packets with invalid structure, however, you should still take care to only send correctly structured packets. If you send a packet with an invalid structure to the client it will cause it to crash, and you will need to reload. Sending packets with an undefined message header to the server can get you banned, but the scripter won't normally allow you to do this._
 
 # Receiving
 
