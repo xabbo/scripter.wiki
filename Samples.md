@@ -6,7 +6,7 @@ Short sample scripts to demonstrate the functionality of the scripter.
 // Loop through furni containing "brown dragon" in its name
 foreach (var item in FloorItems
     .NamedLike("brown dragon")) {
-  // Calculate direction base on x/y location
+  // Calculate direction based on x/y location
   // Either 2 ↘ or 4 ↙
   int dir = 2 + (item.X+item.Y) % 2 * 2;
   // Skip item if its direction already matches
