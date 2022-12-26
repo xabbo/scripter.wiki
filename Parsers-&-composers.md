@@ -3,7 +3,7 @@ Any `IComposable` object such as `FloorItem` can be passed into the `Send` metho
 
 # Client-side injection
 
-Inject a client-side Pink Dragon Lamp at the user's current location:
+Inject a client-side Pink Dragon Lamp at your current location:
 ```cs
 Send(In.ActiveObjectAdd, new FloorItem {
   Id = 123456,
@@ -20,3 +20,21 @@ Send(In.ActiveObjectAdd, new FloorItem {
 });
 ```
 
+Inject a client-side clone of yourself at your current location:
+```cs
+int idx = 123456;
+Send(In.UsersInRoom, (LegacyShort)1, new RoomUser(idx, idx) {
+  Name = Self.Name,
+  Motto = Self.Motto,
+  Figure = Self.Figure,
+  Gender = Self.Gender,
+  Location = Self.Location
+});
+// Direction isn't updated until the client receives a status update
+Send(In.Status, (LegacyShort)1, new EntityStatusUpdate {
+  Index = idx,
+  Location = Self.Location,
+  Direction = Self.Direction,
+  HeadDirection = Self.CurrentUpdate.HeadDirection
+});
+```
