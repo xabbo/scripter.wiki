@@ -63,6 +63,34 @@ foreach (var user in Users)
 
 You can access all furni in the room with `Furni`, floor items with `FloorItems` and wall items with `WallItems`.
 
+If we place a Brown Dragon Lamp in the room we can retrieve the instance of it with the following:
+```cs
+var dragon = FloorItems.Named("brown dragon lamp").FirstOrDefault();
+if (dragon is null)
+  throw Error("Item was not found");
+Log($"Found item at {dragon.Location}");
+```
+
+We can also access various information about the item from furni data using extension methods such as:
+```cs
+Log(dragon.GetName()); // "Brown Dragon Lamp"
+Log(dragon.GetIdentifier()); // "rare_colourable_dragonlamp*4"
+Log(dragon.GetLine()); // "rare"
+Log(dragon.GetInfo()); // an instance of FurniInfo which contains all properties from furni data
+```
+
+Log the count and name of all furni in the room:
+```cs
+foreach (var (descriptor, furni) in Furni
+    .GroupBy(furni => furni.GetDescriptor())
+    .OrderByDescending(group => group.Count())) {
+  Log($"{furni.Count(),4:N0} x {descriptor.GetName()}");
+}
+```
+`GetDescriptor` returns the type (floor/wall), kind (furni id), and variant (for posters) of the item.\
+Since we use this as the key for grouping, we separate items into groups of each unique furni type.\
+We can also call `GetName` on the descriptor like any other item to get the name of the item from furni data.
+
 # Inventory
 
 ...
