@@ -31,21 +31,3 @@ foreach (var item in FloorItems
 }
 ```
 ![Habbo_sFeRuPC20A](https://user-images.githubusercontent.com/58299468/209455051-945d9200-fa63-4d5f-9c31-54dcf249413d.gif)
-
-### Move onto a color tile in front of your avatar when it turns green
-```cs
-// Whenever the state of a floor item changes
-OnFloorItemDataUpdated(e => {
-  var inFront = Self.Location + H.GetDirectionVector(Self.Direction);
-  // If the color tile has turned green
-  if (e.Item.State == (int)ColorTiles.Green &&
-      // and it's in front of yourself
-      e.Item.Location.XY == inFront) {
-    // then move onto the tile
-    Move(e.Item.Location);
-  }
-});
-// Keep the script running
-Wait();
-```
-![Habbo_a4B8ywrgDx](https://user-images.githubusercontent.com/58299468/209460916-7362682b-0673-40d7-9226-a5886870199c.gif)
